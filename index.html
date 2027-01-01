@@ -1,0 +1,1796 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Susana Esteves Ricardo | Terapeuta Integrativa Sistémica — Sementes de Luz</title>
+  <meta name="description" content="Sementes de Luz — Acompanhamento terapêutico individualizado e consciente com Susana Esteves Ricardo, Terapeuta Integrativa Sistémica. 16 anos de percurso em Constelações Sistémicas, Hipnose, PNL, Reiki, Barras de Access e Meditação." />
+  <link rel="icon" type="image/png" href="imagens/simbolo.png" />
+
+  <!-- Tipografia Editorial Elegante -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================
+       PALETA DE CORES & VARIÁVEIS
+       Castanho, Bege, Dourado e Verde
+    ========================================= */
+    :root {
+      --bege-claro: #F8F5EF;
+      --bege-areia: #EFE8DC;
+      --bege-cartao: #FCFBF8;
+      --castanho-escuro: #3A2A20;
+      --castanho-medio: #634E40;
+      --castanho-suave: #8C7768;
+      --verde-musgo: #465B4B;
+      --verde-escuro: #344638;
+      --verde-suave: #E6ECE7;
+      --dourado: #C29B52;
+      --dourado-claro: #DFC388;
+      --borda-suave: rgba(194, 155, 82, 0.28);
+      --sombra-suave: 0 12px 35px rgba(58, 42, 32, 0.07);
+      --sombra-elevada: 0 20px 50px rgba(58, 42, 32, 0.12);
+      --raio: 16px;
+      --transicao: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bege-claro);
+      color: var(--castanho-escuro);
+      line-height: 1.78;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--castanho-escuro);
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Etiqueta dourada acima dos títulos */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--dourado);
+      margin-bottom: 14px;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--dourado);
+      opacity: 0.75;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 56px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      margin-bottom: 18px;
+    }
+
+    .section-header p {
+      color: var(--castanho-medio);
+      font-size: 1.04rem;
+    }
+
+    /* Botões */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 30px;
+      border-radius: 999px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      transition: var(--transicao);
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn svg {
+      width: 19px;
+      height: 19px;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      background: var(--verde-musgo);
+      color: var(--bege-claro);
+      box-shadow: 0 8px 24px rgba(70, 91, 75, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--verde-escuro);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(52, 70, 56, 0.32);
+    }
+
+    .btn-gold {
+      background: var(--dourado);
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(194, 155, 82, 0.28);
+    }
+
+    .btn-gold:hover {
+      background: #B08941;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--castanho-escuro);
+      border-color: var(--dourado);
+    }
+
+    .btn-outline:hover {
+      background: rgba(194, 155, 82, 0.12);
+      transform: translateY(-2px);
+    }
+
+    /* =========================================
+       NAVEGAÇÃO (HEADER)
+    ========================================= */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(248, 245, 239, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(194, 155, 82, 0.18);
+      transition: var(--transicao);
+    }
+
+    .navbar.scrolled {
+      box-shadow: 0 6px 24px rgba(58, 42, 32, 0.06);
+      background: rgba(248, 245, 239, 0.96);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.38rem;
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--castanho-escuro);
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--dourado);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--castanho-medio);
+      position: relative;
+      padding: 4px 0;
+      transition: var(--transicao);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--dourado);
+      transition: var(--transicao);
+    }
+
+    .nav-links a:hover {
+      color: var(--castanho-escuro);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 10px 22px;
+      font-size: 0.86rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--castanho-escuro);
+      padding: 8px;
+    }
+
+    /* =========================================
+       SECÇÃO 1: HOME (HERO)
+    ========================================= */
+    .hero {
+      padding: 135px 0 95px;
+      position: relative;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(194, 155, 82, 0.14), transparent 42%),
+        radial-gradient(circle at 10% 80%, rgba(70, 91, 75, 0.10), transparent 45%),
+        var(--bege-claro);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: var(--verde-suave);
+      color: var(--verde-musgo);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 5.2vw, 4.3rem);
+      font-weight: 600;
+      margin-bottom: 14px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-role {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+      color: var(--dourado);
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .hero-lead {
+      font-size: 1.05rem;
+      color: var(--castanho-medio);
+      max-width: 560px;
+      margin-bottom: 34px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding-top: 26px;
+      border-top: 1px solid var(--borda-suave);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.75rem;
+      color: var(--verde-musgo);
+      line-height: 1.1;
+    }
+
+    .trust-item span {
+      font-size: 0.82rem;
+      color: var(--castanho-suave);
+    }
+
+    /* Moldura orgânica para a foto inicial */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-frame {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      aspect-ratio: 4 / 5;
+      border-radius: 220px 220px 28px 28px;
+      overflow: hidden;
+      box-shadow: var(--sombra-elevada);
+      border: 6px solid var(--bege-cartao);
+      background: var(--bege-areia);
+    }
+
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .hero-frame-accent {
+      position: absolute;
+      inset: -14px -14px 18px 18px;
+      border: 1.5px solid var(--dourado);
+      border-radius: 230px 230px 32px 32px;
+      pointer-events: none;
+      opacity: 0.55;
+      z-index: -1;
+    }
+
+    .hero-floating-card {
+      position: absolute;
+      bottom: 24px;
+      left: -18px;
+      background: rgba(252, 251, 248, 0.95);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--borda-suave);
+      border-radius: 14px;
+      padding: 14px 18px;
+      box-shadow: var(--sombra-suave);
+      max-width: 245px;
+    }
+
+    .hero-floating-card p {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      line-height: 1.35;
+      color: var(--castanho-escuro);
+    }
+
+    /* =========================================
+       SECÇÃO 2: SERVIÇOS TERAPÊUTICOS
+    ========================================= */
+    .services {
+      padding: 100px 0;
+      background: var(--bege-areia);
+      position: relative;
+    }
+
+    .services-intro {
+      max-width: 820px;
+      margin: 0 auto 52px;
+      background: var(--bege-cartao);
+      border: 1px solid var(--borda-suave);
+      border-radius: var(--raio);
+      padding: 36px 40px;
+      text-align: center;
+      box-shadow: var(--sombra-suave);
+    }
+
+    .services-intro h3 {
+      font-size: 1.85rem;
+      color: var(--verde-musgo);
+      margin-bottom: 14px;
+    }
+
+    .services-intro p {
+      color: var(--castanho-medio);
+      font-size: 1.02rem;
+      margin-bottom: 12px;
+    }
+
+    .services-intro p:last-child {
+      margin-bottom: 0;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--bege-cartao);
+      border: 1px solid var(--borda-suave);
+      border-radius: var(--raio);
+      padding: 30px 26px;
+      transition: var(--transicao);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 26px;
+      width: 44px;
+      height: 3px;
+      background: var(--dourado);
+      border-radius: 0 0 4px 4px;
+      transition: var(--transicao);
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--sombra-elevada);
+      border-color: var(--dourado);
+    }
+
+    .service-card:hover::before {
+      width: 72px;
+      background: var(--verde-musgo);
+    }
+
+    .service-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--verde-suave);
+      color: var(--verde-musgo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 6px;
+    }
+
+    .service-icon svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .service-card h4 {
+      font-size: 1.48rem;
+      color: var(--castanho-escuro);
+    }
+
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--castanho-medio);
+      line-height: 1.65;
+    }
+
+    /* Banner de WhatsApp NO MEIO dos Serviços */
+    .whatsapp-mid-banner {
+      margin: 44px 0;
+      background: linear-gradient(135deg, var(--verde-musgo) 0%, var(--verde-escuro) 100%);
+      border-radius: 20px;
+      padding: 42px 44px;
+      border: 1.5px solid rgba(223, 195, 136, 0.45);
+      box-shadow: var(--sombra-elevada);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .whatsapp-mid-banner::after {
+      content: "";
+      position: absolute;
+      right: -60px;
+      top: -60px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(194, 155, 82, 0.22), transparent 70%);
+      pointer-events: none;
+    }
+
+    .whatsapp-mid-content {
+      max-width: 640px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .whatsapp-mid-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--dourado-claro);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .whatsapp-mid-content h3 {
+      color: var(--bege-claro);
+      font-size: clamp(1.7rem, 3vw, 2.25rem);
+      margin-bottom: 10px;
+    }
+
+    .whatsapp-mid-content p {
+      color: rgba(248, 245, 239, 0.88);
+      font-size: 0.98rem;
+    }
+
+    .whatsapp-mid-action {
+      position: relative;
+      z-index: 1;
+      flex-shrink: 0;
+    }
+
+    /* Bloco de Filosofia no fim dos serviços */
+    .services-manifesto {
+      margin-top: 56px;
+      background: var(--bege-cartao);
+      border-left: 4px solid var(--dourado);
+      border-radius: 0 var(--raio) var(--raio) 0;
+      padding: 40px 44px;
+      box-shadow: var(--sombra-suave);
+    }
+
+    .services-manifesto p {
+      color: var(--castanho-medio);
+      font-size: 1.02rem;
+      margin-bottom: 16px;
+    }
+
+    .manifesto-highlight {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--borda-suave);
+      text-align: center;
+    }
+
+    .manifesto-quote {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.45rem, 2.6vw, 1.95rem);
+      font-style: italic;
+      color: var(--castanho-escuro);
+      margin-bottom: 12px;
+      line-height: 1.35;
+    }
+
+    .manifesto-cta-line {
+      font-weight: 600;
+      color: var(--verde-musgo);
+      font-size: 1.02rem;
+    }
+
+    /* =========================================
+       SECÇÃO 3: OFERTA (VÍDEO DE MEDITAÇÃO)
+    ========================================= */
+    .offer {
+      padding: 100px 0;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(194, 155, 82, 0.12), transparent 55%),
+        var(--bege-claro);
+    }
+
+    .offer-box {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--bege-cartao);
+      border: 1px solid var(--borda-suave);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: var(--sombra-elevada);
+      text-align: center;
+    }
+
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      height: 0;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--castanho-escuro);
+      border: 2px solid var(--borda-suave);
+      box-shadow: 0 14px 30px rgba(58, 42, 32, 0.16);
+      margin-bottom: 24px;
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .offer-note {
+      font-size: 0.94rem;
+      color: var(--castanho-medio);
+      max-width: 620px;
+      margin: 0 auto 18px;
+    }
+
+    .offer-yt-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--verde-musgo);
+      border-bottom: 1px solid rgba(70, 91, 75, 0.35);
+      padding-bottom: 2px;
+      transition: var(--transicao);
+    }
+
+    .offer-yt-link:hover {
+      color: var(--dourado);
+      border-color: var(--dourado);
+    }
+
+    /* =========================================
+       SECÇÃO 4: SOBRE MIM (HISTÓRIA EDITORIAL)
+    ========================================= */
+    .about {
+      padding: 105px 0;
+      background: var(--bege-areia);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.82fr 1.18fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .about-sidebar {
+      position: sticky;
+      top: 108px;
+    }
+
+    .about-photo-wrap {
+      position: relative;
+      margin-bottom: 26px;
+    }
+
+    .about-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--sombra-elevada);
+      border: 6px solid var(--bege-cartao);
+      background: var(--bege-claro);
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-badge {
+      position: absolute;
+      bottom: -18px;
+      right: 20px;
+      background: var(--castanho-escuro);
+      color: var(--bege-claro);
+      padding: 16px 22px;
+      border-radius: 16px;
+      border: 1px solid var(--dourado);
+      box-shadow: var(--sombra-elevada);
+      text-align: center;
+    }
+
+    .about-badge strong {
+      display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.85rem;
+      color: var(--dourado-claro);
+      line-height: 1;
+    }
+
+    .about-badge span {
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .about-facts {
+      background: var(--bege-cartao);
+      border: 1px solid var(--borda-suave);
+      border-radius: var(--raio);
+      padding: 24px;
+      box-shadow: var(--sombra-suave);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .about-fact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--castanho-medio);
+    }
+
+    .fact-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--dourado);
+      margin-top: 8px;
+      flex-shrink: 0;
+    }
+
+    .about-fact-row strong {
+      color: var(--castanho-escuro);
+    }
+
+    .about-content h2 {
+      font-size: clamp(2.15rem, 3.8vw, 3.1rem);
+      margin-bottom: 10px;
+    }
+
+    .about-greeting {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.5rem;
+      color: var(--verde-musgo);
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .about-story p {
+      color: var(--castanho-medio);
+      margin-bottom: 16px;
+      font-size: 1.01rem;
+    }
+
+    .about-story strong {
+      color: var(--castanho-escuro);
+      font-weight: 600;
+    }
+
+    .about-credentials-box {
+      margin: 28px 0;
+      background: var(--bege-cartao);
+      border: 1px solid var(--borda-suave);
+      border-left: 4px solid var(--verde-musgo);
+      border-radius: 0 14px 14px 0;
+      padding: 24px 28px;
+      box-shadow: var(--sombra-suave);
+    }
+
+    .about-credentials-box h3 {
+      font-size: 1.38rem;
+      color: var(--verde-musgo);
+      margin-bottom: 10px;
+    }
+
+    .about-credentials-box p {
+      margin-bottom: 0;
+      font-size: 0.96rem;
+    }
+
+    .about-mission-card {
+      margin: 30px 0 32px;
+      background: linear-gradient(135deg, rgba(252, 251, 248, 0.95), rgba(230, 236, 231, 0.55));
+      border: 1px solid var(--dourado);
+      border-radius: var(--raio);
+      padding: 30px 32px;
+      text-align: center;
+    }
+
+    .about-mission-card p {
+      color: var(--castanho-escuro);
+      font-size: 1.02rem;
+      margin-bottom: 14px;
+    }
+
+    .about-mission-question {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.48rem;
+      color: var(--verde-musgo) !important;
+      font-weight: 600;
+      margin-top: 18px;
+      margin-bottom: 20px !important;
+    }
+
+    .about-signature {
+      padding-top: 18px;
+      border-top: 1px solid var(--borda-suave);
+    }
+
+    .about-signature strong {
+      display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem;
+      color: var(--castanho-escuro);
+    }
+
+    .about-signature span {
+      font-size: 0.88rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--dourado);
+      font-weight: 600;
+    }
+
+    .about-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    /* =========================================
+       SECÇÃO 5: FOTOS DO ESPAÇO (GALERIA 8 FOTOS)
+    ========================================= */
+    .space {
+      padding: 100px 0;
+      background: var(--bege-claro);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-item {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      background: var(--bege-areia);
+      border: 1px solid var(--borda-suave);
+      box-shadow: var(--sombra-suave);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .gallery-item::after {
+      content: "Ver foto";
+      position: absolute;
+      inset: 0;
+      background: rgba(58, 42, 32, 0.42);
+      color: var(--bege-claro);
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: var(--transicao);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.07);
+    }
+
+    .gallery-item:hover::after {
+      opacity: 1;
+    }
+
+    /* Lightbox (Ecrã inteiro) */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(36, 26, 20, 0.92);
+      backdrop-filter: blur(6px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 90vw;
+      max-height: 84vh;
+      border-radius: 12px;
+      border: 2px solid rgba(194, 155, 82, 0.5);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      object-fit: contain;
+    }
+
+    .lightbox-btn {
+      position: absolute;
+      background: rgba(248, 245, 239, 0.12);
+      color: var(--bege-claro);
+      border: 1px solid rgba(248, 245, 239, 0.25);
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      font-size: 1.4rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transicao);
+    }
+
+    .lightbox-btn:hover {
+      background: var(--dourado);
+      border-color: var(--dourado);
+    }
+
+    .lightbox-close { top: 24px; right: 24px; }
+    .lightbox-prev { left: 24px; top: 50%; transform: translateY(-50%); }
+    .lightbox-next { right: 24px; top: 50%; transform: translateY(-50%); }
+
+    /* =========================================
+       RODAPÉ (FOOTER)
+    ========================================= */
+    footer {
+      background: var(--castanho-escuro);
+      color: rgba(248, 245, 239, 0.85);
+      padding: 72px 0 32px;
+      border-top: 3px solid var(--dourado);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.8fr 1fr;
+      gap: 48px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid rgba(223, 195, 136, 0.2);
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+    }
+
+    .footer-brand h3 {
+      color: var(--bege-claro);
+      font-size: 1.6rem;
+    }
+
+    .footer-desc {
+      font-size: 0.93rem;
+      color: rgba(248, 245, 239, 0.72);
+      max-width: 380px;
+    }
+
+    .footer-col h4 {
+      color: var(--dourado-claro);
+      font-size: 1.25rem;
+      margin-bottom: 16px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .footer-links a {
+      color: rgba(248, 245, 239, 0.78);
+      transition: var(--transicao);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-links a:hover {
+      color: var(--dourado-claro);
+      transform: translateX(3px);
+    }
+
+    .footer-bottom {
+      padding-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: rgba(248, 245, 239, 0.58);
+    }
+
+    /* Botão Flutuante WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 950;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--verde-musgo);
+      color: var(--bege-claro);
+      border: 2px solid var(--dourado-claro);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 26px rgba(52, 70, 56, 0.35);
+      transition: var(--transicao);
+    }
+
+    .whatsapp-float:hover {
+      background: var(--verde-escuro);
+      transform: scale(1.08);
+    }
+
+    .whatsapp-float svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    /* Animação suave ao fazer scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================
+       RESPONSIVIDADE (TABLET E TELEMÓVEL)
+    ========================================= */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 44px;
+      }
+
+      .about-sidebar {
+        position: static;
+        max-width: 460px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .hero-visual {
+        order: -1;
+      }
+
+      .hero-frame {
+        max-width: 360px;
+      }
+
+      .hero-floating-card {
+        left: 0;
+        bottom: 12px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .whatsapp-mid-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 36px 26px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 34px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: var(--bege-claro);
+        flex-direction: column;
+        padding: 28px 24px 36px;
+        gap: 20px;
+        border-bottom: 1px solid var(--borda-suave);
+        box-shadow: var(--sombra-elevada);
+        transform: translateY(-140%);
+        transition: var(--transicao);
+      }
+
+      .nav-links.active {
+        transform: translateY(0);
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero {
+        padding: 112px 0 72px;
+      }
+
+      .services,
+      .offer,
+      .about,
+      .space {
+        padding: 72px 0;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-intro,
+      .services-manifesto,
+      .offer-box,
+      .about-credentials-box,
+      .about-mission-card {
+        padding: 26px 20px;
+      }
+
+      .about-badge {
+        right: 12px;
+        bottom: -14px;
+        padding: 14px 18px;
+      }
+
+      .lightbox-prev { left: 10px; }
+      .lightbox-next { right: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== NAVEGAÇÃO ====== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <img src="imagens/simbolo.png" alt="Símbolo Susana Esteves Ricardo — Sementes de Luz" class="brand-logo" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <span class="brand-name">Susana Esteves Ricardo</span>
+          <span class="brand-sub">Terapeuta Integrativa Sistémica</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#oferta">Oferta</a></li>
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#espaco">Espaço</a></li>
+        <li>
+          <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20gostaria%20de%20marcar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">
+            Marcar Sessão
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ====== SECÇÃO 1: HOME PAGE ====== -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-badge">Projeto Terapêutico Sementes de Luz ✨</span>
+        <h1>Susana Esteves Ricardo</h1>
+        <p class="hero-role">Terapeuta Integrativa Sistémica ⚜️</p>
+        <p class="hero-lead">
+          Cada pessoa que recebo é única. A sua história, o seu sentir e o seu caminho também. Um espaço seguro de presença, escuta e consciência para transformar dor em amor e vida.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20acompanhamento%20terap%C3%AAutico%20e%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.89 9.87zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+            Agendar via WhatsApp
+          </a>
+          <a href="#servicos" class="btn btn-outline">
+            Explorar Serviços
+          </a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <strong>16+ Anos</strong>
+            <span>De estudo, formação e experiência</span>
+          </div>
+          <div class="trust-item">
+            <strong>IEFP</strong>
+            <span>Formadora Certificada</span>
+          </div>
+          <div class="trust-item">
+            <strong>100% Único</strong>
+            <span>Respeitando o seu ritmo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame-accent"></div>
+        <div class="hero-frame">
+          <img src="imagens/terapeuta-1.jpg" alt="Susana Esteves Ricardo — Terapeuta Integrativa Sistémica" />
+        </div>
+        <div class="hero-floating-card">
+          <p>“Porque cuidar não é aplicar uma técnica. É reconhecer a pessoa que temos diante de nós.”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SECÇÃO 2: SERVIÇOS TERAPÊUTICOS ====== -->
+  <section class="services" id="servicos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Caminho de Descoberta</span>
+        <h2>Serviços Terapêuticos</h2>
+        <p>Acompanhamento individualizado, consciente e sensível à singularidade de cada ser.</p>
+      </div>
+
+      <div class="services-intro reveal">
+        <h3>Acompanhamento Terapêutico</h3>
+        <p>
+          Cada pessoa que recebo é única. A sua história, o seu sentir e o seu caminho também.
+        </p>
+        <p>
+          Ao longo de 16 anos de estudo, formação e experiência, fui integrando diferentes abordagens terapêuticas que hoje fazem parte de um acompanhamento individualizado, consciente e sensível à singularidade de cada ser.
+        </p>
+      </div>
+
+      <!-- PRIMEIRA PARTE DOS SERVIÇOS -->
+      <div class="services-grid reveal">
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="5" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M12 7.5v4.5m0 0-4.2 3.8M12 12l4.2 3.8"/></svg>
+          </div>
+          <h4>Constelações Sistémicas Familiares</h4>
+          <p>Olhar com consciência para as dinâmicas familiares e raízes emocionais que influenciam o presente.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>
+          </div>
+          <h4>Hipnose</h4>
+          <p>Acesso seguro e tranquilo aos recursos internos do inconsciente para ressignificar bloqueios e padrões.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3a7 7 0 0 0-4 12.75V18a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2.25A7 7 0 0 0 12 3z"/><path d="M9.5 14h5"/></svg>
+          </div>
+          <h4>Programação Neurolinguística (PNL)</h4>
+          <p>Ferramentas práticas de clareza mental, comunicação interna e transformação de crenças limitantes.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12c2.5-4 6-6 10-6s7.5 2 10 6c-2.5 4-6 6-10 6s-7.5-2-10-6z"/><circle cx="12" cy="12" r="2.5"/></svg>
+          </div>
+          <h4>Terapia Subliminar</h4>
+          <p>Trabalho subtil e profundo que apoia a harmonização emocional e a abertura a novas perceções.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+          </div>
+          <h4>Desprogramação Neurobiológica</h4>
+          <p>Libertação de memórias celulares e respostas condicionadas para restaurar leveza e equilíbrio.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h4>Terapia Multidimensional</h4>
+          <p>Acompanhamento energético focado na abertura do coração, paz interior e reconciliação emocional.</p>
+        </article>
+      </div>
+
+      <!-- ESPAÇO NO MEIO DOS SERVIÇOS PARA MARCAÇÃO VIA WHATSAPP -->
+      <div class="whatsapp-mid-banner reveal">
+        <div class="whatsapp-mid-content">
+          <span class="whatsapp-mid-tag">Marcação Direta &amp; Esclarecimentos</span>
+          <h3>Não sabe qual a abordagem ideal para o seu momento?</h3>
+          <p>
+            Não precisa de escolher sozinho(a). Envie-me uma mensagem pelo WhatsApp — conversamos com calma sobre o que sente e encontramos juntos o caminho mais adequado para si.
+          </p>
+        </div>
+        <div class="whatsapp-mid-action">
+          <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20estive%20a%20ver%20os%20seus%20servi%C3%A7os%20e%20gostaria%20de%20marcar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.89 9.87zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+            Marcar pelo WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- SEGUNDA PARTE DOS SERVIÇOS -->
+      <div class="services-grid reveal">
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.35-7-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.65-7 10-7 10z"/></svg>
+          </div>
+          <h4>Reiki</h4>
+          <p>Harmonização energética através da imposição das mãos, promovendo relaxamento profundo e bem-estar.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-30 12 12)"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h4>Reiki Quântico</h4>
+          <p>Alinhamento subtil dos campos físico, mental e emocional para ampliar a vitalidade e a serenidade.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c2 4 6 5 6 10a6 6 0 1 1-12 0c0-5 4-6 6-10z"/></svg>
+          </div>
+          <h4>Reiki para Crianças</h4>
+          <p>Um acolhimento suave e adaptado aos mais pequenos, ajudando na calma, sono, foco e regulação emocional.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M7 7h10M7 17h10"/></svg>
+          </div>
+          <h4>Barras de Access</h4>
+          <p>Toque suave em pontos específicos da cabeça para dissolver ruído mental, stress e sobrecarga emocional.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3a9 9 0 0 0 0 18 7 7 0 0 1 0-18z"/></svg>
+          </div>
+          <h4>Meditação</h4>
+          <p>Práticas de presença, respiração e silêncio interior para cultivar equilíbrio no dia a dia.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22c4-4 7-7.5 7-12a7 7 0 0 0-14 0c0 4.5 3 8 7 12z"/><path d="M12 10v6"/></svg>
+          </div>
+          <h4>Abordagem Integrativa</h4>
+          <p>Outras ferramentas integradas de forma sensível e personalizada, sempre ao ritmo das suas necessidades.</p>
+        </article>
+      </div>
+
+      <!-- FILOSOFIA DE TRABALHO (TEXTO ORIGINAL) -->
+      <div class="services-manifesto reveal">
+        <p>
+          Cada uma destas abordagens representa uma ferramenta de conhecimento e exploração, que integro de forma consciente, respeitando a individualidade, a história, o ritmo e as necessidades de quem me procura.
+        </p>
+        <p>
+          Não trabalho com fórmulas mágicas, nem respostas iguais para todos. Acredito que cada processo é um caminho de descoberta, onde o acolhimento, a escuta e a consciência podem abrir espaço a novas formas de sentir, compreender e viver.
+        </p>
+        <p>
+          As ferramentas fazem parte do meu percurso. A presença, a escuta e o respeito pela individualidade de cada pessoa são a essência do meu trabalho.
+        </p>
+
+        <div class="manifesto-highlight">
+          <p class="manifesto-quote">
+            “Porque cuidar não é aplicar uma técnica.<br />
+            É reconhecer a pessoa que temos diante de nós.”
+          </p>
+          <p class="manifesto-cta-line">
+            Vamos JUNTOS abraçar a vida e transformar dor em CONSCIÊNCIA e CONSCIÊNCIA em amor e vida 💚
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SECÇÃO 3: OFERTA (VÍDEO DE MEDITAÇÃO) ====== -->
+  <section class="offer" id="oferta">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Oferta Especial</span>
+        <h2>Um Momento de Pausa Para Si</h2>
+        <p>Preparei esta meditação guiada como um presente para o seu bem-estar. Encontre um lugar tranquilo, respire fundo e permita-se abrandar.</p>
+      </div>
+
+      <div class="offer-box reveal">
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/8sBh6PXv0jE?rel=0"
+            title="Meditação Guiada — Susana Esteves Ricardo"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p class="offer-note">
+          Recomendo ouvir com auscultadores num momento em que não seja interrompido(a). Pode regressar a esta meditação sempre que sentir necessidade de se recentrar.
+        </p>
+        <a href="https://youtu.be/8sBh6PXv0jE" target="_blank" rel="noopener noreferrer" class="offer-yt-link">
+          Abrir vídeo diretamente no YouTube →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SECÇÃO 4: SOBRE MIM ====== -->
+  <section class="about" id="sobre">
+    <div class="container about-grid">
+      <aside class="about-sidebar reveal">
+        <div class="about-photo-wrap">
+          <div class="about-photo">
+            <img src="imagens/sobre.jpg" alt="Susana Esteves Ricardo — Sobre Mim" />
+          </div>
+          <div class="about-badge">
+            <strong>16 Anos</strong>
+            <span>De Percurso &amp; Estudo</span>
+          </div>
+        </div>
+
+        <div class="about-facts">
+          <div class="about-fact-row">
+            <span class="fact-dot"></span>
+            <span><strong>Raízes:</strong> Nascida em Barcelos, Portugal</span>
+          </div>
+          <div class="about-fact-row">
+            <span class="fact-dot"></span>
+            <span><strong>Projeto:</strong> Sementes de Luz ✨</span>
+          </div>
+          <div class="about-fact-row">
+            <span class="fact-dot"></span>
+            <span><strong>Certificação:</strong> Formadora Certificada pelo IEFP</span>
+          </div>
+          <div class="about-fact-row">
+            <span class="fact-dot"></span>
+            <span><strong>Também facilita:</strong> Retiros Terapêuticos, Biomagnetismo e Healing – Método das Rosas</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="about-content reveal">
+        <span class="eyebrow">Sobre Mim</span>
+        <h2>A Minha História &amp; Missão</h2>
+        <p class="about-greeting">Saúdo todas vocês, Sementes de Luz ✨</p>
+
+        <div class="about-story">
+          <p>
+            O meu nome é <strong>Susana Esteves Ricardo</strong>, nasci em Barcelos, na terra do Galo, símbolo muitas vezes atribuído a Portugal.
+          </p>
+          <p>
+            As raízes que trago pela minha ancestralidade também estão ligadas ao barro, pelo meu avô paterno, e ensinaram-me a simplicidade, o amor e a força, apesar de tudo!
+          </p>
+          <p>
+            Hoje sou uma Mulher madura, consciente, cheia de sonhos no coração, apaixonada pela vida, pelo meu companheiro de muitas décadas, pelas minhas filhas, e <strong>GRATA</strong> acima de tudo, por me ter encontrado no meio do caos que de forma inconsciente criei.
+          </p>
+          <p>
+            Desde cedo senti que a vida é mais do que sobrevivência, e que todos carregamos algo Divino, algo Maior, que eu não sabia explicar, mas que agora sei, porque descobri o caminho para a minha alma.
+          </p>
+          <p>
+            A busca pelo sentido de algo maior levou-me a mergulhar no meu autoconhecimento e na compreensão da minha espiritualidade, depois de um desafio enorme que vivi em 2010, onde descobri e integrei diferentes terapias que me transformaram profundamente.
+          </p>
+          <p>
+            No ano de 2018, depois de muitas formações e de ter tido a sorte de encontrar muitas pessoas Luz no meu caminho, tornei-me <strong>Terapeuta Complementar Integrativa</strong>.
+          </p>
+
+          <div class="about-credentials-box">
+            <h3>Formação &amp; Ferramentas Terapêuticas</h3>
+            <p>
+              Sou Formadora Certificada pelo IEFP, Facilitadora de Constelações Sistémicas Familiares, Constelações Neurointegrativas (Hipnose), Biomagnetismo, Reiki Tradicional, Reiki Quântico, Terapia Multidimensional, Programação Neurolinguística, Barras de Access, Desprogramação Neurobiológica, Meditação Guiada e Mindfulness, Healing – Método das Rosas e facilitadora de Retiros Terapêuticos, entre outras ferramentas ✨
+            </p>
+          </div>
+
+          <p>
+            O meu estudo é contínuo, sempre com o intuito do meu próprio crescimento e depois para o partilhar convosco.
+          </p>
+          <p>
+            Através do meu projeto terapêutico, <strong>Sementes de Luz</strong>, coloco ao serviço tudo o que aprendi, ajudando pessoas a reencontrar a sua essência, a libertar bloqueios e a despertar a sua luz interior.
+          </p>
+
+          <div class="about-mission-card">
+            <p>
+              Acredito que cada ser humano é uma semente divina capaz de florescer em amor e consciência.
+            </p>
+            <p>
+              A minha missão é ser ponte entre corpo e alma, dor e cura, passado e futuro. Cada encontro, cada partilha, é uma oportunidade de semear luz e abrir caminhos de transformação.
+            </p>
+            <p>
+              Sonho com um mundo onde cada ser humano vive em harmonia consigo, com os outros e com a Mãe Terra.
+            </p>
+            <p class="about-mission-question">
+              Vamos juntos abraçar a vida e transformar dor em consciência e consciência em amor e vida?
+            </p>
+            <div class="about-signature">
+              <strong>Susana Esteves Ricardo</strong>
+              <span>Terapeuta Integrativa Sistémica ⚜️</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-actions">
+          <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20li%20a%20sua%20hist%C3%B3ria%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Falar Comigo no WhatsApp
+          </a>
+          <a href="https://www.instagram.com/susanaestevesricardo/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Seguir no Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SECÇÃO 5: FOTOS DO ESPAÇO ====== -->
+  <section class="space" id="espaco">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">O Nosso Refúgio</span>
+        <h2>O Espaço</h2>
+        <p>Um ambiente pensado com calma, harmonia e conforto para que se sinta em casa desde o primeiro instante. Clique em qualquer imagem para ampliar.</p>
+      </div>
+
+      <div class="gallery-grid reveal" id="galleryGrid">
+        <div class="gallery-item"><img src="imagens/espaco-1.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 1" loading="lazy" /></div>
+        <div class="gallery-item"><img src="imagens/espaco-2.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 2" loading="lazy" /></div>
+        <div class="gallery-item"><img src="imagens/espaco-3.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 3" loading="lazy" /></div>
+        <div class="gallery-item"><img src="imagens/espaco-4.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 4" loading="lazy" /></div>
+        <div class="gallery-item"><img src="imagens/espaco-5.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 5" loading="lazy" /></div>
+        <div class="gallery-item"><img src="imagens/espaco-6.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 6" loading="lazy" /></div>
+        <div class="gallery-item"><img src="imagens/espaco-7.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 7" loading="lazy" /></div>
+        <div class="gallery-item"><img src="imagens/espaco-8.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 8" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== LIGHTBOX PARA AMPLIAR FOTOS DO ESPAÇO ====== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-btn lightbox-close" id="lbClose" aria-label="Fechar">×</button>
+    <button class="lightbox-btn lightbox-prev" id="lbPrev" aria-label="Foto anterior">‹</button>
+    <img src="" alt="Foto ampliada do espaço" id="lbImg" />
+    <button class="lightbox-btn lightbox-next" id="lbNext" aria-label="Foto seguinte">›</button>
+  </div>
+
+  <!-- ====== RODAPÉ ====== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="imagens/simbolo.png" alt="Símbolo Susana Esteves Ricardo" onerror="this.style.display='none'" />
+            <h3>Susana Esteves Ricardo</h3>
+          </div>
+          <p class="footer-desc">
+            Terapeuta Integrativa Sistémica ⚜️ — Projeto Sementes de Luz. Acompanhamento individualizado, consciente e sensível à singularidade de cada ser.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Serviços Terapêuticos</a></li>
+            <li><a href="#oferta">Oferta — Meditação</a></li>
+            <li><a href="#sobre">Sobre Mim</a></li>
+            <li><a href="#espaco">Fotos do Espaço</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contactos &amp; Marcações</h4>
+          <ul class="footer-links">
+            <li>
+              <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20gostaria%20de%20marcar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer">
+                WhatsApp: +351 964 314 264
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/susanaestevesricardo/" target="_blank" rel="noopener noreferrer">
+                Instagram: @susanaestevesricardo
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Susana Esteves Ricardo — Sementes de Luz. Todos os direitos reservados.</span>
+        <span>Transformar dor em consciência, e consciência em amor e vida.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== BOTÃO FLUTUANTE WHATSAPP ====== -->
+  <a
+    href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20gostaria%20de%20marcar%20uma%20sess%C3%A3o."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Contactar por WhatsApp"
+    title="Marcar via WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.89 9.87zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
+
+  <script>
+    // Ano automático no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Sombra subtil na navbar ao fazer scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 30);
+    });
+
+    // Menu mobile
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    // Animação suave de entrada nas secções
+    const reveals = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      reveals.forEach(el => observer.observe(el));
+    } else {
+      reveals.forEach(el => el.classList.add('visible'));
+    }
+
+    // Lightbox da galeria de fotos do espaço
+    const galleryImgs = Array.from(document.querySelectorAll('#galleryGrid img'));
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbClose = document.getElementById('lbClose');
+    const lbPrev = document.getElementById('lbPrev');
+    const lbNext = document.getElementById('lbNext');
+    let currentIndex = 0;
+
+    function openLightbox(index) {
+      currentIndex = index;
+      lbImg.src = galleryImgs[currentIndex].src;
+      lbImg.alt = galleryImgs[currentIndex].alt;
+      lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function showNext(dir) {
+      currentIndex = (currentIndex + dir + galleryImgs.length) % galleryImgs.length;
+      lbImg.src = galleryImgs[currentIndex].src;
+      lbImg.alt = galleryImgs[currentIndex].alt;
+    }
+
+    galleryImgs.forEach((img, idx) => {
+      img.parentElement.addEventListener('click', () => openLightbox(idx));
+    });
+
+    lbClose.addEventListener('click', closeLightbox);
+    lbPrev.addEventListener('click', () => showNext(-1));
+    lbNext.addEventListener('click', () => showNext(1));
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') showNext(1);
+      if (e.key === 'ArrowLeft') showNext(-1);
+    });
+  </script>
+</body>
+</html>
