@@ -105,12 +105,12 @@
     .section-header {
       text-align: center;
       max-width: 740px;
-      margin: 0 auto 56px;
+      margin: 0 auto 48px;
     }
 
     .section-header h2 {
       font-size: clamp(2.2rem, 4vw, 3.2rem);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .section-header p {
@@ -274,7 +274,6 @@
       width: 100%;
     }
 
-    /* Botão Marcar Sessão na navbar com texto branco */
     .nav-links a.nav-cta {
       padding: 11px 24px;
       font-size: 0.88rem;
@@ -384,7 +383,6 @@
       color: var(--castanho-suave);
     }
 
-    /* Moldura orgânica para a foto inicial */
     .hero-visual {
       position: relative;
       display: flex;
@@ -442,7 +440,7 @@
     }
 
     /* =========================================
-       SECÇÃO 2: SERVIÇOS TERAPÊUTICOS
+       SECÇÃO 2: SERVIÇOS TERAPÊUTICOS (MINIMALISTA)
     ========================================= */
     .services {
       padding: 100px 0;
@@ -450,128 +448,143 @@
       position: relative;
     }
 
-    .services-intro {
-      max-width: 820px;
-      margin: 0 auto 52px;
-      background: var(--bege-cartao);
-      border: 1px solid var(--borda-suave);
-      border-radius: var(--raio);
-      padding: 36px 40px;
+    .services-editorial-lead {
+      max-width: 760px;
+      margin: 0 auto 44px;
       text-align: center;
-      box-shadow: var(--sombra-suave);
     }
 
-    .services-intro h3 {
-      font-size: 1.85rem;
-      color: var(--verde-musgo);
+    .services-editorial-lead p {
+      color: var(--castanho-medio);
+      font-size: 1.04rem;
       margin-bottom: 14px;
     }
 
-    .services-intro p {
-      color: var(--castanho-medio);
-      font-size: 1.02rem;
-      margin-bottom: 12px;
-    }
-
-    .services-intro p:last-child {
+    .services-editorial-lead p:last-child {
       margin-bottom: 0;
     }
 
-    .services-grid {
+    /* Lista minimalista de terapias em 2 colunas (acordeão suave) */
+    .therapies-minimal {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .therapies-hint {
+      text-align: center;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--castanho-suave);
+      margin-bottom: 24px;
+    }
+
+    .therapies-columns {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
+      grid-template-columns: repeat(2, 1fr);
+      column-gap: 56px;
+      border-top: 1px solid var(--borda-suave);
     }
 
-    .service-card {
-      background: var(--bege-cartao);
-      border: 1px solid var(--borda-suave);
-      border-radius: var(--raio);
-      padding: 30px 26px;
-      transition: var(--transicao);
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+    .therapy-item {
+      border-bottom: 1px solid var(--borda-suave);
     }
 
-    .service-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 26px;
-      width: 44px;
-      height: 3px;
-      background: var(--dourado);
-      border-radius: 0 0 4px 4px;
-      transition: var(--transicao);
-    }
-
-    .service-card:hover {
-      transform: translateY(-5px);
-      box-shadow: var(--sombra-elevada);
-      border-color: var(--dourado);
-    }
-
-    .service-card:hover::before {
-      width: 72px;
-      background: var(--verde-musgo);
-    }
-
-    .service-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: var(--verde-suave);
-      color: var(--verde-musgo);
+    .therapy-trigger {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 4px;
       display: flex;
       align-items: center;
-      justify-content: center;
-      margin-bottom: 6px;
-    }
-
-    .service-icon svg {
-      width: 21px;
-      height: 21px;
-    }
-
-    .service-card h4 {
-      font-size: 1.48rem;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      cursor: pointer;
       color: var(--castanho-escuro);
+      transition: var(--transicao);
     }
 
-    .service-card p {
-      font-size: 0.92rem;
+    .therapy-trigger:hover .therapy-title {
+      color: var(--verde-musgo);
+    }
+
+    .therapy-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.42rem;
+      font-weight: 600;
+      line-height: 1.25;
+      transition: var(--transicao);
+    }
+
+    .therapy-plus {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid var(--borda-suave);
+      color: var(--dourado);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      font-weight: 300;
+      line-height: 1;
+      flex-shrink: 0;
+      transition: var(--transicao);
+    }
+
+    .therapy-item.open .therapy-plus {
+      transform: rotate(45deg);
+      background: var(--verde-musgo);
+      border-color: var(--verde-musgo);
+      color: #FFFFFF;
+    }
+
+    .therapy-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s ease;
+    }
+
+    .therapy-item.open .therapy-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .therapy-panel-inner {
+      overflow: hidden;
+    }
+
+    .therapy-panel-inner p {
+      padding: 0 4px 20px;
+      font-size: 0.94rem;
       color: var(--castanho-medio);
-      line-height: 1.65;
+      line-height: 1.68;
     }
 
-    /* Bloco de Filosofia */
+    /* Filosofia minimalista (sem caixa pesada) */
     .services-manifesto {
-      margin-top: 48px;
-      background: var(--bege-cartao);
-      border-left: 4px solid var(--dourado);
-      border-radius: 0 var(--raio) var(--raio) 0;
-      padding: 40px 44px;
-      box-shadow: var(--sombra-suave);
-    }
-
-    .services-manifesto p {
-      color: var(--castanho-medio);
-      font-size: 1.02rem;
-      margin-bottom: 16px;
-    }
-
-    .manifesto-highlight {
-      margin-top: 24px;
-      padding-top: 24px;
+      max-width: 820px;
+      margin: 56px auto 0;
+      padding: 32px 0 0;
       border-top: 1px solid var(--borda-suave);
       text-align: center;
     }
 
+    .services-manifesto p {
+      color: var(--castanho-medio);
+      font-size: 1rem;
+      margin-bottom: 14px;
+    }
+
+    .manifesto-highlight {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--borda-suave);
+    }
+
     .manifesto-quote {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(1.45rem, 2.6vw, 1.95rem);
+      font-size: clamp(1.5rem, 2.7vw, 2rem);
       font-style: italic;
       color: var(--castanho-escuro);
       margin-bottom: 12px;
@@ -581,15 +594,15 @@
     .manifesto-cta-line {
       font-weight: 600;
       color: var(--verde-musgo);
-      font-size: 1.02rem;
+      font-size: 1rem;
     }
 
     /* Banner verde de WhatsApp NO FIM dos Serviços */
     .whatsapp-mid-banner {
-      margin-top: 44px;
+      margin-top: 48px;
       background: linear-gradient(135deg, var(--verde-musgo) 0%, var(--verde-escuro) 100%);
       border-radius: 20px;
-      padding: 42px 44px;
+      padding: 40px 44px;
       border: 1.5px solid rgba(223, 195, 136, 0.45);
       box-shadow: var(--sombra-elevada);
       display: flex;
@@ -912,7 +925,7 @@
     }
 
     /* =========================================
-       SECÇÃO 5: FOTOS DO ESPAÇO (GALERIA 7 FOTOS CENTRADA)
+       SECÇÃO 5: O NOSSO/TEU REFÚGIO (GALERIA 3x3)
     ========================================= */
     .space {
       padding: 100px 0;
@@ -920,16 +933,13 @@
     }
 
     .gallery-grid {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 18px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
     }
 
     .gallery-item {
       position: relative;
-      flex: 0 1 calc(25% - 14px);
-      min-width: 220px;
       aspect-ratio: 4 / 3;
       border-radius: 14px;
       overflow: hidden;
@@ -963,7 +973,7 @@
     }
 
     .gallery-item:hover img {
-      transform: scale(1.07);
+      transform: scale(1.06);
     }
 
     .gallery-item:hover::after {
@@ -1174,13 +1184,8 @@
         bottom: 12px;
       }
 
-      .services-grid {
+      .gallery-grid {
         grid-template-columns: repeat(2, 1fr);
-      }
-
-      .gallery-item {
-        flex: 0 1 calc(50% - 9px);
-        min-width: 0;
       }
 
       .whatsapp-mid-banner {
@@ -1230,12 +1235,10 @@
         padding: 72px 0;
       }
 
-      .services-grid {
+      .therapies-columns {
         grid-template-columns: 1fr;
       }
 
-      .services-intro,
-      .services-manifesto,
       .offer-box,
       .about-credentials-box,
       .about-mission-card {
@@ -1258,8 +1261,8 @@
         white-space: normal;
       }
 
-      .gallery-item {
-        flex: 1 1 100%;
+      .gallery-grid {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -1290,7 +1293,7 @@
         <li><a href="#servicos">Serviços</a></li>
         <li><a href="#oferta">Oferta</a></li>
         <li><a href="#sobre">Sobre Mim</a></li>
-        <li><a href="#espaco">Espaço</a></li>
+        <li><a href="#espaco">Refúgio</a></li>
         <li>
           <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20gostaria%20de%20marcar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">
             Marcar Sessão
@@ -1349,7 +1352,7 @@
     </div>
   </section>
 
-  <!-- ====== SECÇÃO 2: SERVIÇOS TERAPÊUTICOS ====== -->
+  <!-- ====== SECÇÃO 2: SERVIÇOS TERAPÊUTICOS (MINIMALISTA) ====== -->
   <section class="services" id="servicos">
     <div class="container">
       <div class="section-header reveal">
@@ -1358,125 +1361,170 @@
         <p>Acompanhamento individualizado, consciente e sensível à singularidade de cada ser.</p>
       </div>
 
-      <div class="services-intro reveal">
-        <h3>Acompanhamento Terapêutico</h3>
+      <div class="services-editorial-lead reveal">
         <p>
-          Cada pessoa que recebo é única. A sua história, o seu sentir e o seu caminho também.
-        </p>
-        <p>
-          Ao longo de 16 anos de estudo, formação e experiência, fui integrando diferentes abordagens terapêuticas que hoje fazem parte de um acompanhamento individualizado, consciente e sensível à singularidade de cada ser.
+          Cada pessoa que recebo é única. A sua história, o seu sentir e o seu caminho também. Ao longo de 16 anos de estudo, formação e experiência, fui integrando diferentes abordagens terapêuticas que hoje fazem parte de um acompanhamento consciente e adaptado a ti.
         </p>
       </div>
 
-      <!-- TODAS AS TERAPIAS -->
-      <div class="services-grid reveal">
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="5" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M12 7.5v4.5m0 0-4.2 3.8M12 12l4.2 3.8"/></svg>
-          </div>
-          <h4>Constelações Sistémicas Familiares</h4>
-          <p>Olhar com consciência para as dinâmicas familiares e raízes emocionais que influenciam o presente.</p>
-        </article>
+      <!-- LISTA MINIMALISTA EM 2 COLUNAS -->
+      <div class="therapies-minimal reveal">
+        <p class="therapies-hint">Clica em cada abordagem para conheceres mais</p>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>
+        <div class="therapies-columns">
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Constelações Sistémicas Familiares</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Olhar com consciência para as dinâmicas familiares e raízes emocionais que influenciam o presente.</p>
+              </div>
+            </div>
           </div>
-          <h4>Hipnose</h4>
-          <p>Acesso seguro e tranquilo aos recursos internos do inconsciente para ressignificar bloqueios e padrões.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3a7 7 0 0 0-4 12.75V18a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2.25A7 7 0 0 0 12 3z"/><path d="M9.5 14h5"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Hipnose</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Acesso seguro e tranquilo aos recursos internos do inconsciente para ressignificar bloqueios e padrões.</p>
+              </div>
+            </div>
           </div>
-          <h4>Programação Neurolinguística (PNL)</h4>
-          <p>Ferramentas práticas de clareza mental, comunicação interna e transformação de crenças limitantes.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12c2.5-4 6-6 10-6s7.5 2 10 6c-2.5 4-6 6-10 6s-7.5-2-10-6z"/><circle cx="12" cy="12" r="2.5"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Programação Neurolinguística (PNL)</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Ferramentas práticas de clareza mental, comunicação interna e transformação de crenças limitantes.</p>
+              </div>
+            </div>
           </div>
-          <h4>Terapia Subliminar</h4>
-          <p>Trabalho subtil e profundo que apoia a harmonização emocional e a abertura a novas perceções.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Terapia Subliminar</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Trabalho subtil e profundo que apoia a harmonização emocional e a abertura a novas perceções.</p>
+              </div>
+            </div>
           </div>
-          <h4>Desprogramação Neurobiológica</h4>
-          <p>Libertação de memórias celulares e respostas condicionadas para restaurar leveza e equilíbrio.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Desprogramação Neurobiológica</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Libertação de memórias celulares e respostas condicionadas para restaurar leveza e equilíbrio.</p>
+              </div>
+            </div>
           </div>
-          <h4>Terapia Multidimensional</h4>
-          <p>Acompanhamento energético focado na abertura do coração, paz interior e reconciliação emocional.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.35-7-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.65-7 10-7 10z"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Terapia Multidimensional</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Acompanhamento energético focado na abertura do coração, paz interior e reconciliação emocional.</p>
+              </div>
+            </div>
           </div>
-          <h4>Reiki</h4>
-          <p>Harmonização energética através da imposição das mãos, promovendo relaxamento profundo e bem-estar.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-30 12 12)"/><circle cx="12" cy="12" r="2"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Reiki</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Harmonização energética através da imposição das mãos, promovendo relaxamento profundo e bem-estar.</p>
+              </div>
+            </div>
           </div>
-          <h4>Reiki Quântico</h4>
-          <p>Alinhamento subtil dos campos físico, mental e emocional para ampliar a vitalidade e a serenidade.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c2 4 6 5 6 10a6 6 0 1 1-12 0c0-5 4-6 6-10z"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Reiki Quântico</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Alinhamento subtil dos campos físico, mental e emocional para ampliar a vitalidade e a serenidade.</p>
+              </div>
+            </div>
           </div>
-          <h4>Reiki para Crianças</h4>
-          <p>Um acolhimento suave e adaptado aos mais pequenos, ajudando na calma, sono, foco e regulação emocional.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M7 7h10M7 17h10"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Reiki para Crianças</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Um acolhimento suave e adaptado aos mais pequenos, ajudando na calma, sono, foco e regulação emocional.</p>
+              </div>
+            </div>
           </div>
-          <h4>Barras de Access</h4>
-          <p>Toque suave em pontos específicos da cabeça para dissolver ruído mental, stress e sobrecarga emocional.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3a9 9 0 0 0 0 18 7 7 0 0 1 0-18z"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Barras de Access</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Toque suave em pontos específicos da cabeça para dissolver ruído mental, stress e sobrecarga emocional.</p>
+              </div>
+            </div>
           </div>
-          <h4>Meditação</h4>
-          <p>Práticas de presença, respiração e silêncio interior para cultivar equilíbrio no dia a dia.</p>
-        </article>
 
-        <article class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22c4-4 7-7.5 7-12a7 7 0 0 0-14 0c0 4.5 3 8 7 12z"/><path d="M12 10v6"/></svg>
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Meditação</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Práticas de presença, respiração e silêncio interior para cultivar equilíbrio no dia a dia.</p>
+              </div>
+            </div>
           </div>
-          <h4>Abordagem Integrativa</h4>
-          <p>Outras ferramentas integradas de forma sensível e personalizada, sempre ao ritmo das tuas necessidades.</p>
-        </article>
+
+          <div class="therapy-item">
+            <button class="therapy-trigger" type="button" aria-expanded="false">
+              <span class="therapy-title">Abordagem Integrativa</span>
+              <span class="therapy-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="therapy-panel">
+              <div class="therapy-panel-inner">
+                <p>Outras ferramentas integradas de forma sensível e personalizada, sempre ao ritmo das tuas necessidades.</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <!-- FILOSOFIA DE TRABALHO (TEXTO ORIGINAL) -->
+      <!-- FILOSOFIA DE TRABALHO (MINIMALISTA) -->
       <div class="services-manifesto reveal">
         <p>
           Cada uma destas abordagens representa uma ferramenta de conhecimento e exploração, que integro de forma consciente, respeitando a individualidade, a história, o ritmo e as necessidades de quem me procura.
         </p>
         <p>
-          Não trabalho com fórmulas mágicas, nem respostas iguais para todos. Acredito que cada processo é um caminho de descoberta, onde o acolhimento, a escuta e a consciência podem abrir espaço a novas formas de sentir, compreender e viver.
-        </p>
-        <p>
-          As ferramentas fazem parte do meu percurso. A presença, a escuta e o respeito pela individualidade de cada pessoa são a essência do meu trabalho.
+          Não trabalho com fórmulas mágicas, nem respostas iguais para todos. Acredito que cada processo é um caminho de descoberta, onde o acolhimento, a escuta e a consciência podem abrir espaço a novas formas de sentir, compreender e viver. As ferramentas fazem parte do meu percurso — a presença, a escuta e o respeito pela individualidade de cada pessoa são a essência do meu trabalho.
         </p>
 
         <div class="manifesto-highlight">
@@ -1643,23 +1691,24 @@
     </div>
   </section>
 
-  <!-- ====== SECÇÃO 5: FOTOS DO ESPAÇO ====== -->
+  <!-- ====== SECÇÃO 5: O NOSSO/TEU REFÚGIO ====== -->
   <section class="space" id="espaco">
     <div class="container">
       <div class="section-header reveal">
-        <span class="eyebrow">O Nosso Refúgio</span>
-        <h2>O Espaço</h2>
+        <h2>O Nosso/Teu Refúgio</h2>
         <p>Um ambiente pensado com calma, harmonia e conforto para que te sintas em casa desde o primeiro instante. Clica em qualquer imagem para ampliar.</p>
       </div>
 
       <div class="gallery-grid reveal" id="galleryGrid">
-        <div class="gallery-item"><img src="espaco-1.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 1" loading="lazy" /></div>
-        <div class="gallery-item"><img src="espaco-2.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 2" loading="lazy" /></div>
-        <div class="gallery-item"><img src="espaco-3.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 3" loading="lazy" /></div>
-        <div class="gallery-item"><img src="espaco-4.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 4" loading="lazy" /></div>
-        <div class="gallery-item"><img src="espaco-5.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 5" loading="lazy" /></div>
-        <div class="gallery-item"><img src="espaco-6.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 6" loading="lazy" /></div>
-        <div class="gallery-item"><img src="espaco-7.jpg" alt="Espaço terapêutico Sementes de Luz — Foto 7" loading="lazy" /></div>
+        <div class="gallery-item"><img src="espaco-1.jpg" alt="Centro Terapêutico Sementes de Luz — Foto 1" loading="lazy" /></div>
+        <div class="gallery-item"><img src="espaco-2.jpg" alt="Centro Terapêutico Sementes de Luz — Foto 2" loading="lazy" /></div>
+        <div class="gallery-item"><img src="espaco-3.jpg" alt="Centro Terapêutico Sementes de Luz — Foto 3" loading="lazy" /></div>
+        <div class="gallery-item"><img src="espaco-4.jpg" alt="Centro Terapêutico Sementes de Luz — Foto 4" loading="lazy" /></div>
+        <div class="gallery-item"><img src="espaco-5.jpg" alt="Centro Terapêutico Sementes de Luz — Foto 5" loading="lazy" /></div>
+        <div class="gallery-item"><img src="espaco-6.jpg" alt="Centro Terapêutico Sementes de Luz — Foto 6" loading="lazy" /></div>
+        <div class="gallery-item"><img src="espaco-7.jpg" alt="Centro Terapêutico Sementes de Luz — Foto 7" loading="lazy" /></div>
+        <div class="gallery-item"><img src="espaco-8.jpg" alt="Centro Terapêutico Sementes de Luz — Foto 8" loading="lazy" /></div>
+        <div class="gallery-item"><img src="espaco-9.jpg" alt="Centro Terapêutico Sementes de Luz — Foto 9" loading="lazy" /></div>
       </div>
     </div>
   </section>
@@ -1693,7 +1742,7 @@
             <li><a href="#servicos">Serviços Terapêuticos</a></li>
             <li><a href="#oferta">Oferta — Meditação</a></li>
             <li><a href="#sobre">Sobre Mim</a></li>
-            <li><a href="#espaco">Fotos do Espaço</a></li>
+            <li><a href="#espaco">O Nosso/Teu Refúgio</a></li>
           </ul>
         </div>
 
@@ -1752,6 +1801,15 @@
     });
     navLinks.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    // Acordeão minimalista das terapias
+    document.querySelectorAll('.therapy-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isOpen = item.classList.toggle('open');
+        btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
     });
 
     // Animação suave de entrada nas secções
