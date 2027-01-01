@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Susana Esteves Ricardo | Terapeuta Integrativa Sistémica — Sementes de Luz</title>
-  <meta name="description" content="Sementes de Luz — Acompanhamento terapêutico individualizado e consciente com Susana Esteves Ricardo, Terapeuta Integrativa Sistémica. 16 anos de percurso em Constelações Sistémicas, Hipnose, PNL, Reiki, Barras de Access e Meditação." />
+  <meta name="description" content="Centro Terapêutico Sementes de Luz — Acompanhamento terapêutico individualizado e consciente com Susana Esteves Ricardo, Terapeuta Integrativa Sistémica. 16 anos de percurso em Constelações Sistémicas, Hipnose, PNL, Reiki, Barras de Access e Meditação." />
   <link rel="icon" type="image/jpeg" href="simbolo.jpg" />
 
   <!-- Tipografia Editorial Elegante -->
@@ -142,24 +142,26 @@
 
     .btn-primary {
       background: var(--verde-musgo);
-      color: var(--bege-claro);
+      color: #FFFFFF;
       box-shadow: 0 8px 24px rgba(70, 91, 75, 0.25);
     }
 
     .btn-primary:hover {
       background: var(--verde-escuro);
+      color: #FFFFFF;
       transform: translateY(-2px);
       box-shadow: 0 12px 28px rgba(52, 70, 56, 0.32);
     }
 
     .btn-gold {
       background: var(--dourado);
-      color: #fff;
+      color: #FFFFFF;
       box-shadow: 0 8px 24px rgba(194, 155, 82, 0.28);
     }
 
     .btn-gold:hover {
       background: #B08941;
+      color: #FFFFFF;
       transform: translateY(-2px);
     }
 
@@ -272,9 +274,19 @@
       width: 100%;
     }
 
-    .nav-cta {
-      padding: 10px 22px;
-      font-size: 0.86rem;
+    /* Botão Marcar Sessão na navbar com texto branco */
+    .nav-links a.nav-cta {
+      padding: 11px 24px;
+      font-size: 0.88rem;
+      color: #FFFFFF;
+    }
+
+    .nav-links a.nav-cta:hover {
+      color: #FFFFFF;
+    }
+
+    .nav-links a.nav-cta::after {
+      display: none;
     }
 
     .menu-toggle {
@@ -300,8 +312,8 @@
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 64px;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 48px;
       align-items: center;
     }
 
@@ -321,16 +333,17 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.8rem, 5.2vw, 4.3rem);
+      font-size: clamp(2.15rem, 3.65vw, 3.45rem);
       font-weight: 600;
-      margin-bottom: 14px;
-      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+      letter-spacing: -0.015em;
+      white-space: nowrap;
     }
 
     .hero-role {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-style: italic;
-      font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+      font-size: clamp(1.1rem, 1.5vw, 1.32rem);
       color: var(--dourado);
       margin-bottom: 24px;
       font-weight: 500;
@@ -381,7 +394,7 @@
     .hero-frame {
       position: relative;
       width: 100%;
-      max-width: 440px;
+      max-width: 430px;
       aspect-ratio: 4 / 5;
       border-radius: 220px 220px 28px 28px;
       overflow: hidden;
@@ -533,9 +546,47 @@
       line-height: 1.65;
     }
 
-    /* Banner de WhatsApp NO MEIO dos Serviços */
+    /* Bloco de Filosofia */
+    .services-manifesto {
+      margin-top: 48px;
+      background: var(--bege-cartao);
+      border-left: 4px solid var(--dourado);
+      border-radius: 0 var(--raio) var(--raio) 0;
+      padding: 40px 44px;
+      box-shadow: var(--sombra-suave);
+    }
+
+    .services-manifesto p {
+      color: var(--castanho-medio);
+      font-size: 1.02rem;
+      margin-bottom: 16px;
+    }
+
+    .manifesto-highlight {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--borda-suave);
+      text-align: center;
+    }
+
+    .manifesto-quote {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.45rem, 2.6vw, 1.95rem);
+      font-style: italic;
+      color: var(--castanho-escuro);
+      margin-bottom: 12px;
+      line-height: 1.35;
+    }
+
+    .manifesto-cta-line {
+      font-weight: 600;
+      color: var(--verde-musgo);
+      font-size: 1.02rem;
+    }
+
+    /* Banner verde de WhatsApp NO FIM dos Serviços */
     .whatsapp-mid-banner {
-      margin: 44px 0;
+      margin-top: 44px;
       background: linear-gradient(135deg, var(--verde-musgo) 0%, var(--verde-escuro) 100%);
       border-radius: 20px;
       padding: 42px 44px;
@@ -592,44 +643,6 @@
       position: relative;
       z-index: 1;
       flex-shrink: 0;
-    }
-
-    /* Bloco de Filosofia no fim dos serviços */
-    .services-manifesto {
-      margin-top: 56px;
-      background: var(--bege-cartao);
-      border-left: 4px solid var(--dourado);
-      border-radius: 0 var(--raio) var(--raio) 0;
-      padding: 40px 44px;
-      box-shadow: var(--sombra-suave);
-    }
-
-    .services-manifesto p {
-      color: var(--castanho-medio);
-      font-size: 1.02rem;
-      margin-bottom: 16px;
-    }
-
-    .manifesto-highlight {
-      margin-top: 24px;
-      padding-top: 24px;
-      border-top: 1px solid var(--borda-suave);
-      text-align: center;
-    }
-
-    .manifesto-quote {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(1.45rem, 2.6vw, 1.95rem);
-      font-style: italic;
-      color: var(--castanho-escuro);
-      margin-bottom: 12px;
-      line-height: 1.35;
-    }
-
-    .manifesto-cta-line {
-      font-weight: 600;
-      color: var(--verde-musgo);
-      font-size: 1.02rem;
     }
 
     /* =========================================
@@ -1100,7 +1113,7 @@
       height: 58px;
       border-radius: 50%;
       background: var(--verde-musgo);
-      color: var(--bege-claro);
+      color: #FFFFFF;
       border: 2px solid var(--dourado-claro);
       display: flex;
       align-items: center;
@@ -1240,6 +1253,11 @@
     }
 
     @media (max-width: 540px) {
+      .hero h1 {
+        font-size: clamp(1.68rem, 7.2vw, 2.25rem);
+        white-space: normal;
+      }
+
       .gallery-item {
         flex: 1 1 100%;
       }
@@ -1286,9 +1304,9 @@
   <section class="hero" id="inicio">
     <div class="container hero-grid">
       <div class="hero-content">
-        <span class="hero-badge">Projeto Terapêutico Sementes de Luz ✨</span>
+        <span class="hero-badge">Centro Terapêutico Sementes de Luz ✨</span>
         <h1>Susana Esteves Ricardo</h1>
-        <p class="hero-role">Terapeuta Integrativa Sistémica ⚜️</p>
+        <p class="hero-role">Terapeuta Integrativa Sistémica</p>
         <p class="hero-lead">
           Cada pessoa que recebo é única. A sua história, o seu sentir e o seu caminho também. Um espaço seguro de presença, escuta e consciência para transformar dor em amor e vida.
         </p>
@@ -1314,7 +1332,7 @@
           </div>
           <div class="trust-item">
             <strong>100% Único</strong>
-            <span>Respeitando o seu ritmo</span>
+            <span>Respeitando o teu ritmo</span>
           </div>
         </div>
       </div>
@@ -1350,7 +1368,7 @@
         </p>
       </div>
 
-      <!-- PRIMEIRA PARTE DOS SERVIÇOS -->
+      <!-- TODAS AS TERAPIAS -->
       <div class="services-grid reveal">
         <article class="service-card">
           <div class="service-icon">
@@ -1399,27 +1417,7 @@
           <h4>Terapia Multidimensional</h4>
           <p>Acompanhamento energético focado na abertura do coração, paz interior e reconciliação emocional.</p>
         </article>
-      </div>
 
-      <!-- ESPAÇO NO MEIO DOS SERVIÇOS PARA MARCAÇÃO VIA WHATSAPP -->
-      <div class="whatsapp-mid-banner reveal">
-        <div class="whatsapp-mid-content">
-          <span class="whatsapp-mid-tag">Marcação Direta &amp; Esclarecimentos</span>
-          <h3>Não sabe qual a abordagem ideal para o seu momento?</h3>
-          <p>
-            Não precisa de escolher sozinho(a). Envie-me uma mensagem pelo WhatsApp — conversamos com calma sobre o que sente e encontramos juntos o caminho mais adequado para si.
-          </p>
-        </div>
-        <div class="whatsapp-mid-action">
-          <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20estive%20a%20ver%20os%20seus%20servi%C3%A7os%20e%20gostaria%20de%20marcar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.89 9.87zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
-            Marcar pelo WhatsApp
-          </a>
-        </div>
-      </div>
-
-      <!-- SEGUNDA PARTE DOS SERVIÇOS -->
-      <div class="services-grid reveal">
         <article class="service-card">
           <div class="service-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.35-7-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.65-7 10-7 10z"/></svg>
@@ -1465,7 +1463,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22c4-4 7-7.5 7-12a7 7 0 0 0-14 0c0 4.5 3 8 7 12z"/><path d="M12 10v6"/></svg>
           </div>
           <h4>Abordagem Integrativa</h4>
-          <p>Outras ferramentas integradas de forma sensível e personalizada, sempre ao ritmo das suas necessidades.</p>
+          <p>Outras ferramentas integradas de forma sensível e personalizada, sempre ao ritmo das tuas necessidades.</p>
         </article>
       </div>
 
@@ -1491,6 +1489,23 @@
           </p>
         </div>
       </div>
+
+      <!-- ESPAÇO NO FIM DOS SERVIÇOS PARA MARCAÇÃO VIA WHATSAPP -->
+      <div class="whatsapp-mid-banner reveal">
+        <div class="whatsapp-mid-content">
+          <span class="whatsapp-mid-tag">Marcação Direta &amp; Esclarecimentos</span>
+          <h3>Não sabes qual a abordagem ideal para o teu momento?</h3>
+          <p>
+            Não precisas de escolher sozinho(a). Envia-me uma mensagem pelo WhatsApp — conversamos com calma sobre o que sentes e encontramos juntos o caminho mais adequado para ti.
+          </p>
+        </div>
+        <div class="whatsapp-mid-action">
+          <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20estive%20a%20ver%20os%20servi%C3%A7os%20e%20gostaria%20de%20marcar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.89 9.87zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+            Marcar pelo WhatsApp
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1499,8 +1514,8 @@
     <div class="container">
       <div class="section-header reveal">
         <span class="eyebrow">Oferta Especial</span>
-        <h2>Um Momento de Pausa Para Si</h2>
-        <p>Preparei esta meditação guiada como um presente para o seu bem-estar. Encontre um lugar tranquilo, respire fundo e permita-se abrandar.</p>
+        <h2>Um Momento de Pausa Para Ti</h2>
+        <p>Preparei esta meditação guiada como um presente para o teu bem-estar. Encontra um lugar tranquilo, respira fundo e permite-te abrandar.</p>
       </div>
 
       <div class="offer-box reveal">
@@ -1514,7 +1529,7 @@
           </iframe>
         </div>
         <p class="offer-note">
-          Recomendo ouvir com auscultadores num momento em que não seja interrompido(a). Pode regressar a esta meditação sempre que sentir necessidade de se recentrar.
+          Recomendo ouvires com auscultadores num momento em que não sejas interrompido(a). Podes regressar a esta meditação sempre que sentires necessidade de te recentrar.
         </p>
         <a href="https://youtu.be/8sBh6PXv0jE" target="_blank" rel="noopener noreferrer" class="offer-yt-link">
           Abrir vídeo diretamente no YouTube →
@@ -1544,7 +1559,7 @@
           </div>
           <div class="about-fact-row">
             <span class="fact-dot"></span>
-            <span><strong>Projeto:</strong> Sementes de Luz ✨</span>
+            <span><strong>Centro Terapêutico:</strong> Sementes de Luz ✨</span>
           </div>
           <div class="about-fact-row">
             <span class="fact-dot"></span>
@@ -1593,7 +1608,7 @@
             O meu estudo é contínuo, sempre com o intuito do meu próprio crescimento e depois para o partilhar convosco.
           </p>
           <p>
-            Através do meu projeto terapêutico, <strong>Sementes de Luz</strong>, coloco ao serviço tudo o que aprendi, ajudando pessoas a reencontrar a sua essência, a libertar bloqueios e a despertar a sua luz interior.
+            Através do meu <strong>Centro Terapêutico Sementes de Luz</strong>, coloco ao serviço tudo o que aprendi, ajudando pessoas a reencontrar a sua essência, a libertar bloqueios e a despertar a sua luz interior.
           </p>
 
           <div class="about-mission-card">
@@ -1617,7 +1632,7 @@
         </div>
 
         <div class="about-actions">
-          <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20li%20a%20sua%20hist%C3%B3ria%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <a href="https://wa.me/351964314264?text=Ol%C3%A1%20Susana%2C%20li%20a%20tua%20hist%C3%B3ria%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
             Falar Comigo no WhatsApp
           </a>
           <a href="https://www.instagram.com/susanaestevesricardo/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
@@ -1634,7 +1649,7 @@
       <div class="section-header reveal">
         <span class="eyebrow">O Nosso Refúgio</span>
         <h2>O Espaço</h2>
-        <p>Um ambiente pensado com calma, harmonia e conforto para que se sinta em casa desde o primeiro instante. Clique em qualquer imagem para ampliar.</p>
+        <p>Um ambiente pensado com calma, harmonia e conforto para que te sintas em casa desde o primeiro instante. Clica em qualquer imagem para ampliar.</p>
       </div>
 
       <div class="gallery-grid reveal" id="galleryGrid">
@@ -1667,7 +1682,7 @@
             <h3>Susana Esteves Ricardo</h3>
           </div>
           <p class="footer-desc">
-            Terapeuta Integrativa Sistémica ⚜️ — Projeto Sementes de Luz. Acompanhamento individualizado, consciente e sensível à singularidade de cada ser.
+            Terapeuta Integrativa Sistémica — Centro Terapêutico Sementes de Luz. Acompanhamento individualizado, consciente e sensível à singularidade de cada ser.
           </p>
         </div>
 
@@ -1700,7 +1715,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© <span id="year"></span> Susana Esteves Ricardo — Sementes de Luz. Todos os direitos reservados.</span>
+        <span>© <span id="year"></span> Susana Esteves Ricardo — Centro Terapêutico Sementes de Luz. Todos os direitos reservados.</span>
         <span>Transformar dor em consciência, e consciência em amor e vida.</span>
       </div>
     </div>
